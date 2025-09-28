@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stack Card Slider</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="center">
+    <div class="slide-indicator" aria-live="polite">
+      <span id="current-slide">1</span> / <span id="total-slides">4</span>
+    </div>
+
+    <div class="stack-area">
+      <div class="left" aria-label="Card stack slider">
+        <div class="cards">
+          <!-- Card 1 -->
+          <div class="card"
+               data-title="Rascal Doesn't Dream of Santa Claus"
+               data-description="A first-year statistical science student at a university in Yokohama. He's an odd-ball who doesn't own a smartphone in this day and age." 
+               data-url="https://rascaldoesnotdream.com/santaclaus/">
+            <div class="sub">Mai Sakurajima</div>
+            <div class="content">Mai Sakurajima (桜島 麻衣) is the main heroine of the Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai series.</div>
+            <img src="/images/mai eps 25.png" alt="Mai Sakurajima">
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card"
+               data-title="My Dress Up Darling Season 2"
+               data-description="A quiet loner and the popular girl at school find common ground, making their cosplay dreams come true."
+               data-url="https://bisquedoll-anime.com/">
+            <div class="sub">Marin Kitagawa</div>
+            <div class="content">Marin Kitagawa (喜多川 海夢) is the female protagonist in the Sono Bisque Doll wa Koi wo suru series.</div>
+            <img src="/images/marin eps 24.png" alt="Marin Kitagawa">
+          </div>
+
+          <!-- Card 3 -->
+          <div class="card"
+               data-title="The Fragrant Flower Blooms with Dignity"
+               data-description="An elite girls' school resides next to a boys' school for delinquents. One day, two students from each school, Kaoruko and Rintaro, meet and develop a connection."
+               data-url="https://kaoruhana-anime.com/">
+            <div class="sub">Kaoruko Waguri</div>
+            <div class="content">Kaoruko Waguri (和栗 薫子) is a student at Kikyo Private Academy and the deuteragonist of Kaoru Hana wa Rin to Saku.</div>
+            <img src="/images/kaoruko eps 13.png" alt="Kaoruko Waguri">
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="title" id="right-title">The 100 Girlfriends</div>
+        <div class="sub-title" id="right-desc">
+          The 100 Girlfriends Who Really, Really, Really, Really, Really Love You is a romantic-comedy series written by Nakamura Rikito and drawn by Nozawa Yukiko.
+          <br/>
+        </div>
+      </div>
+    </div>
+
+    <div class="slider-controls" role="group" aria-label="Slide navigation">
+      <button class="nav-btn" id="prev-btn" aria-label="Previous slide">← Previous</button>
+      <button class="nav-btn" id="next-btn" aria-label="Next slide">Next →</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
